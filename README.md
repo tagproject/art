@@ -21,12 +21,5 @@ This repository contains all kinds of graphic assets for our GitHub repositories
 
 ### Shared configs
 
-- [`@tagproject/base-shared-config`](https://www.npmjs.com/package/@tagproject/base-shared-config)
-- [`@tagproject/docs-shared-config`](https://www.npmjs.com/package/@tagproject/docs-shared-config)
-- [`@tagproject/vscode-shared-config`](https://www.npmjs.com/package/@tagproject/vscode-shared-config)
-- [`@tagproject/ts-package-shared-config`](https://www.npmjs.com/package/@tagproject/ts-package-shared-config)
-- [`@tagproject/ts-library-shared-config`](https://www.npmjs.com/package/@tagproject/ts-library-shared-config)
-
-### InDev:
-
-- sophty-ui
+- [`@tagproject/shared-config-pkg`](https://www.npmjs.com/package/@tagproject/shared-config-pkg)
+- [`@tagproject/shared-config-util`](https://www.npmjs.com/package/@tagproject/shared-config-util)
